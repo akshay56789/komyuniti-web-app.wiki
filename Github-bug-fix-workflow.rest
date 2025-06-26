@@ -1,0 +1,61 @@
+Welcome to the komyuniti-web-app wiki!
+while making bug fix, follow these steps:
+
+🧰 Git Bug-Fix Branch Workflow
+
+Start from the main branch
+
+git checkout main
+
+git pull origin main
+
+Create a new bug-fix branch
+
+git checkout -b bug/fix-some-issue
+
+Make your changes
+
+Edit and save your files
+
+Check your changes
+
+git status
+
+Stage the changes
+
+To stage all changes: git add .
+
+To stage a specific file: git add path/to/your_file.py
+
+Commit your changes
+
+git commit -m "Fix: corrected login redirect bug"
+
+(Optional) Pull latest changes from main into your bug-fix branch
+
+git pull origin main --no-edit
+
+Push your branch to GitHub
+
+git push origin bug/fix-some-issue
+
+Create a Pull Request on GitHub
+
+Go to your GitHub repository
+
+Click “Compare & pull request”
+
+Confirm base: main ← compare: bug/fix-some-issue
+
+Add a title and description
+
+Click “Create pull request”
+
+(Optional) After the PR is merged, clean up the branch
+
+git branch -d bug/fix-some-issue
+
+git push origin --delete bug/fix-some-issue
+
+✅ Done! Your bug fix is now part of the main branch.
+
